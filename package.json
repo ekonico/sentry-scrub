@@ -1,0 +1,25 @@
+{
+  "name": "@ekoni/sentry-scrub",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "description": "Allowlist PII scrub for Sentry events, a no-throw React Native Sentry init, and server secret redaction.",
+  "main": "src/sentry/scrub.ts",
+  "types": "src/sentry/scrub.ts",
+  "exports": {
+    "./sentry": "./src/sentry/scrub.ts",
+    "./sentry/native": "./src/sentry/native.ts",
+    "./security/secrets": "./src/security/secrets.ts",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src/**/*.ts"
+  ],
+  "scripts": {
+    "test": "node --test \"src/**/*.test.mjs\""
+  },
+  "engines": {
+    "node": ">=22.18"
+  }
+}
